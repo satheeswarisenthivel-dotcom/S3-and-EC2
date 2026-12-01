@@ -70,7 +70,7 @@ Go to EC2 Instances.
 Select your instance → Instance State → Terminate.
 
 ## Output:
-Simple Storage Service:
+
 <img width="647" height="290" alt="Screenshot 2026-12-01 085526" src="https://github.com/user-attachments/assets/9bddcb44-176c-4e38-a9e1-3d9317f28996" />
 
 
